@@ -33,17 +33,16 @@ Originally built as a command-line engine, the core physics and game state logic
    ```bash
    git clone https://github.com/YourUsername/space-fleet-simulator.git
    cd space-fleet-simulator
-Create a virtual environment (Optional but recommended):
-code
-Bash
-python -m venv venv
-source venv/bin/activate  # On Windows: venv\Scripts\activate
-Install API Dependencies:
-(Only required if running the FastAPI server)
-code
-Bash
-pip install fastapi uvicorn pydantic
-🎮 How to Run
+2. **Create a virtual environment (Optional but recommended):**
+   ```bash
+   python -m venv venv
+   source venv/bin/activate  # On Windows: venv\Scripts\activate
+3. **Install API Dependencies:**
+   *(Only required if running the FastAPI server)
+   ```bash
+   pip install fastapi uvicorn pydantic
+   
+## 🎮 How to Run
 Because of the decoupled architecture, you can interface with the simulation engine in three different ways:
 1. Command Line Interface (CLI Engine)
 Run the core engine through the terminal. This mode reads a spatial configuration file and writes real-time logs to an output directory.
